@@ -1,0 +1,46 @@
+{
+  "skill": "caijing-writer",
+  "title": "财经杂志深度调查报道写作流程",
+  "nodes": [
+    {
+      "title": "给报道选题",
+      "subtitle": "政策/行业/公司事件+结构性问题",
+      "type": "io"
+    },
+    {
+      "title": "确认参数",
+      "subtitle": "对象、核心追问、字数",
+      "type": "gate"
+    },
+    {
+      "title": "搭人物宏观框架",
+      "subtitle": "选典型人物+定宏观坐标系",
+      "type": "code"
+    },
+    {
+      "title": "多方信源采集",
+      "subtitle": "政策文件/智库/采访/权威媒体",
+      "type": "reuse"
+    },
+    {
+      "title": "套骨架写正文",
+      "subtitle": "5套playbook模板择一展开",
+      "type": "reuse"
+    },
+    {
+      "title": "写深度正文",
+      "subtitle": "人物代入+调查+结构性分析",
+      "type": "code"
+    },
+    {
+      "title": "自检清单卡点",
+      "subtitle": "查信源≥3/来源标注/开放结尾",
+      "type": "gate"
+    },
+    {
+      "title": "交付深度报道",
+      "subtitle": "可发布财经调查长文",
+      "type": "io"
+    }
+  ]
+}
